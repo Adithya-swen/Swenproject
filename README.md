@@ -1,6 +1,6 @@
 ﻿# Swenproject
 A simple Java-based AI Assistant named **SWEN**.
-## Aboutr the Project
+## About the Project
 This is a console-based AI Assistant built in Java.
 It greets the user, takes basic input (phone number, OTP, and name) and introduces itself as an AI helper.
 
